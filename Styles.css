@@ -1,0 +1,15 @@
+html body{
+    background-color: #1A1A1A;
+}
+body nav{
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(38, 38, 38, 0.464);
+    animation: float 3s ease-in-out infinite;
+
+}
+body nav div{
+    background-color: #161616;
+}
+body nav div img{
+    width: 200px;
+}
