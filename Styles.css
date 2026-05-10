@@ -1,15 +1,37 @@
-html body{
-    background-color: #1A1A1A;
+body.p-3 {
+    background-color: #E8D1A7;
 }
-body nav{
+
+body nav.custom-nav {
     border-radius: 15px;
-    box-shadow: 0 15px 35px rgba(38, 38, 38, 0.464);
-    animation: float 3s ease-in-out infinite;
+    background-color: #875D2A !important;
+}
+.nav-txts {
+    color: #E8D1A7 !important;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 32px;
+    text-transform: uppercase;
+    text-shadow: 0px 6px 8px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    gap: 5px;
 
 }
-body nav div{
-    background-color: #161616;
+ul {
+  list-style: none !important;
 }
-body nav div img{
-    width: 200px;
+.icon{
+    font-size: 35px;
+    color: #E8D1A7;
+}
+#icons{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+nav.flx-nav{
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
 }
